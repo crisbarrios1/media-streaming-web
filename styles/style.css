@@ -1,4 +1,73 @@
-.hola{
-    color: rgb(4, 3, 82);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+.encabezado{
+    width: 100%;
+    height: 10vh;
+    background-color: rgb(2, 59, 2); 
+}
+
+.nav_bar{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width: 12em;
+}
+
+.lista_nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+.lista_nav li{
+    padding: 35px;
+}
+
+a{
+    color: yellow;
+    font-size: 1.5em;
+}
+
+a:selection{
+    color: blue;
+}
+
+.hero_image{
+    position: relative;
+    width: 100%;
+    height: 80vh;
+}
+
+.frase_hero{
+    font-size: 13rem;
+    width: 19rem;
+    position: absolute;
+    right: 50%; 
+    left: 50%;
+    top: 50%;
+    bottom: 50%;    
+    color: yellow;
+}
+
+table{
+    width: 100%;
+    padding: 30px;
+    border: 2px dotted white;
+}
+
+tr th{
+    padding: 40px;
     font-size: 2rem;
+    color: yellow;
 }
